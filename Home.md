@@ -19,3 +19,7 @@ https://discord.gg/zbdZuVZUtf
 `📋` Dashboard - **https://chatcool.thinkright20man.repl.co/dashboard**
 
 `📕` Documentation - **https://thinkright20.gitbook.io/chatcool/**
+
+### 🔎 License:
+
+[MIT License](https://github.com/ChatCool-Inc/chatcool/blob/main/LICENSE.md)
