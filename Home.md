@@ -1,9 +1,19 @@
-## Welcome to the ChatCool Wiki.
+## 👋 Welcome to the ChatCool Wiki.
 
-### Here, old and new versions of the bot are posted and can be publicly seen by anybody.
-Sometimes, we may not mention updates mentioned on the Discord or releases because they are **minor** updates.
+### 📮 Here, old and new versions of the bot are posted and can be publicly seen by anybody.
 
-Enjoy scrolling through our wiki page!
+🤫 Sometimes, we may not mention updates mentioned on the Discord or releases because they are **minor** updates.
 
-If you have any questions, join:
+🖱️ Enjoy scrolling through our wiki page!
+
+❓ If you have any questions, join:
 https://discord.gg/zbdZuVZUtf
+
+
+### 🔗 Helpful Links:
+
+`📩` Invite Me - **https://chatcool.thinkright20man.repl.co/invite**
+
+`🌐` Website - **https://chatcool.thinkright20man.repl.co/**
+
+`📋` Dashboard - **https://chatcool.thinkright20man.repl.co/dashboard**
