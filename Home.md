@@ -17,3 +17,5 @@ https://discord.gg/zbdZuVZUtf
 `🌐` Website - **https://chatcool.thinkright20man.repl.co/**
 
 `📋` Dashboard - **https://chatcool.thinkright20man.repl.co/dashboard**
+
+`📕` Documentation - **https://thinkright20.gitbook.io/chatcool/**
