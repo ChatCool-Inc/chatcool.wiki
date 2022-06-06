@@ -16,7 +16,7 @@ https://discord.gg/zbdZuVZUtf
 
 `🌐` Website - **https://chatcool.thinkright20man.repl.co/**
 
-`🗳️` Vote - **https://top.gg/bot/843953838079737866**
+`🗳️` Vote - **https://top.gg/bot/843953838079737866 AND **https://adsreference.com/project/view?id=647****
 
 `📋` Dashboard - **https://chatcool.thinkright20man.repl.co/dashboard**
 
