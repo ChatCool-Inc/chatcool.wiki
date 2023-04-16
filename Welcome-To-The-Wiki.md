@@ -25,7 +25,6 @@ https://discord.gg/zbdZuVZUtf
 ### 🔎 License:
 
 [MIT License](https://github.com/ChatCool-Inc/chatcool/blob/main/LICENSE.md)
-# Chatcool
 
 ### 💲 Donate:
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A0A7JKG27)
